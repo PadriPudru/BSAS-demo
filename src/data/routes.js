@@ -1,0 +1,225 @@
+// Real GPS coordinates for Gran Canaria bus routes
+// All coordinates verified inside GC bbox (27.6–28.3N, -15.9 to -15.2W)
+
+export const mapRoutes = [
+  {
+    id: 'L30-carlos',
+    name: 'Línea 30 · Sta. Catalina → Maspalomas',
+    driver: 'Carlos R. Medina',
+    score: 92, services: 8, km: 187, harsh: 3, mod: 11,
+    color: '#1ab4ca',
+    stops: [
+      [28.1363, -15.4358], [28.1001, -15.4301], [27.9922, -15.4208],
+      [27.9258, -15.4001], [27.8952, -15.3942], [27.8742, -15.3948],
+      [27.8141, -15.5058], [27.7601, -15.5849],
+    ],
+    stopNames: [
+      'Estación Santa Catalina', 'San Cristóbal', 'Cruce Hoya de La Plata',
+      'Bahía Feliz', 'Playa del Águila', 'San Agustín',
+      'Playa del Inglés', 'Faro de Maspalomas',
+    ],
+    harshPoints: [[28.1001,-15.4301],[27.9258,-15.4001],[27.8141,-15.5058]],
+    modPoints: [
+      [28.1200,-15.4330],[28.0800,-15.4280],[27.9600,-15.4180],
+      [27.9050,-15.3980],[27.8500,-15.4200],[27.8300,-15.4600],
+      [27.7900,-15.5480],[27.9750,-15.4100],[28.0300,-15.4260],
+      [27.8650,-15.4050],[27.8200,-15.4800],
+    ],
+    center: [27.9900, -15.4800], zoom: 11,
+    risks: [
+      { loc: [28.1001,-15.4301], desc: 'San Cristóbal · 1 frenada brusca en rotonda' },
+      { loc: [27.9258,-15.4001], desc: 'Bahía Feliz · frenada brusca en curva costera' },
+      { loc: [27.8141,-15.5058], desc: 'Playa del Inglés · 1 frenada en acceso complejo' },
+    ],
+  },
+  {
+    id: 'L02',
+    name: 'Línea 02 · Circular Las Palmas',
+    driver: 'Roberto S. Pérez',
+    score: 95, services: 9, km: 204, harsh: 1, mod: 5,
+    color: '#1ab4ca',
+    stops: [
+      [28.1363,-15.4358],[28.1108,-15.4178],[28.1028,-15.4118],
+      [28.1148,-15.4038],[28.1238,-15.4028],[28.1358,-15.4218],
+      [28.1363,-15.4358],
+    ],
+    stopNames: [
+      'Santa Catalina', 'Triana / San Telmo', 'Vegueta',
+      'Schamann', 'Altavista', 'Alcaravaneras', 'Santa Catalina',
+    ],
+    harshPoints: [[28.1028,-15.4118]],
+    modPoints: [
+      [28.1200,-15.4260],[28.1088,-15.4158],[28.1188,-15.4033],
+      [28.1298,-15.4023],[28.1358,-15.4288],
+    ],
+    center: [28.1200, -15.4188], zoom: 14,
+    risks: [
+      { loc: [28.1028,-15.4118], desc: 'Vegueta · frenada brusca en cruce' },
+    ],
+  },
+  {
+    id: 'L30-luis',
+    name: 'Línea 30 · Sta. Catalina → Maspalomas',
+    driver: 'Luis A. Suárez',
+    score: 88, services: 8, km: 185, harsh: 2, mod: 8,
+    color: '#1ab4ca',
+    stops: [
+      [28.1363,-15.4358],[28.1001,-15.4301],[27.9922,-15.4208],
+      [27.9258,-15.4001],[27.8952,-15.3942],[27.8742,-15.3948],
+      [27.8141,-15.5058],[27.7601,-15.5849],
+    ],
+    stopNames: [
+      'Estación Santa Catalina', 'San Cristóbal', 'Cruce Hoya de La Plata',
+      'Bahía Feliz', 'Playa del Águila', 'San Agustín',
+      'Playa del Inglés', 'Faro de Maspalomas',
+    ],
+    harshPoints: [[28.0800,-15.4280],[27.9922,-15.4208]],
+    modPoints: [
+      [28.1200,-15.4330],[28.0520,-15.4250],[27.9600,-15.4180],
+      [27.9050,-15.3980],[27.8500,-15.4200],[27.8300,-15.4600],
+      [27.7900,-15.5480],[27.9750,-15.4100],
+    ],
+    center: [27.9900, -15.4800], zoom: 11,
+    risks: [
+      { loc: [28.0800,-15.4280], desc: 'Puente Nuevo · 2 frenadas moderadas' },
+      { loc: [27.9922,-15.4208], desc: 'Cruce Hoya de La Plata · 2 frenadas' },
+    ],
+  },
+  {
+    id: 'L47',
+    name: 'Línea 47 · Auditorio → Tamaraceite',
+    driver: 'María C. Reyes',
+    score: 74, services: 6, km: 251, harsh: 4, mod: 9,
+    color: '#D4AE12',
+    stops: [
+      [28.1462,-15.4621],[28.1512,-15.4488],[28.1363,-15.4358],
+      [28.1148,-15.4238],[28.1028,-15.4178],[28.1218,-15.4088],
+    ],
+    stopNames: [
+      'Auditorio Alfredo Kraus', 'Isleta / Puerto', 'Santa Catalina',
+      'Siete Palmas', 'Hospital Dr. Negrín', 'Tamaraceite',
+    ],
+    harshPoints: [
+      [28.1462,-15.4621],[28.1280,-15.4298],
+      [28.1120,-15.4128],[28.1028,-15.4178],
+    ],
+    modPoints: [
+      [28.1488,-15.4555],[28.1420,-15.4478],[28.1320,-15.4328],
+      [28.1208,-15.4268],[28.1088,-15.4208],[28.1068,-15.4158],
+      [28.1148,-15.4108],[28.1188,-15.4098],[28.1240,-15.4138],
+    ],
+    center: [28.1280, -15.4355], zoom: 13,
+    risks: [
+      { loc: [28.1462,-15.4621], desc: 'Auditorio · frenada brusca bajando rampa' },
+      { loc: [28.1280,-15.4298], desc: 'Av. Marítima · 2 frenadas en semáforos' },
+      { loc: [28.1120,-15.4128], desc: 'Siete Palmas norte · frenada brusca' },
+    ],
+  },
+  {
+    id: 'L12',
+    name: 'Línea 12 · Teatro → Campus Tafira',
+    driver: 'Ana M. Torres',
+    score: 67, services: 7, km: 178, harsh: 6, mod: 14,
+    color: '#D4AE12',
+    stops: [
+      [28.1028,-15.4231],[28.0921,-15.4318],[28.0822,-15.4398],
+      [28.0701,-15.4501],[28.0612,-15.4588],[28.0489,-15.4662],
+    ],
+    stopNames: [
+      'Teatro Pérez Galdós', 'San Roque', 'Lomo Blanco',
+      'Tafira Baja', 'Tafira Alta', 'Campus Universitario',
+    ],
+    harshPoints: [
+      [28.1028,-15.4231],[28.0921,-15.4318],
+      [28.0822,-15.4398],[28.0701,-15.4501],
+      [28.0612,-15.4588],[28.0489,-15.4662],
+    ],
+    modPoints: [
+      [28.0975,-15.4275],[28.0870,-15.4358],[28.0762,-15.4450],
+      [28.0656,-15.4545],[28.0550,-15.4625],[28.0750,-15.4475],
+      [28.0850,-15.4368],[28.0950,-15.4298],[28.0680,-15.4520],
+      [28.0580,-15.4610],[28.0920,-15.4348],[28.0780,-15.4428],
+      [28.0640,-15.4568],[28.0510,-15.4645],
+    ],
+    center: [28.0758, -15.4447], zoom: 13,
+    risks: [
+      { loc: [28.1028,-15.4231], desc: 'Teatro Pérez Galdós · 2 frenadas bruscas' },
+      { loc: [28.0921,-15.4318], desc: 'San Roque · curva pronunciada · 2 frenadas' },
+      { loc: [28.0701,-15.4501], desc: 'Tafira Baja · curva brusca · 2 frenadas' },
+    ],
+  },
+  {
+    id: 'L21',
+    name: 'Línea 21 · Puerto → Escaleritas → Negrín',
+    driver: 'Elena V. Morales',
+    score: 58, services: 6, km: 298, harsh: 8, mod: 16,
+    color: '#D4AE12',
+    stops: [
+      [28.1441,-15.4181],[28.1363,-15.4358],[28.1298,-15.4358],
+      [28.1148,-15.4328],[28.1028,-15.4178],[28.1188,-15.4258],
+      [28.1363,-15.4358],
+    ],
+    stopNames: [
+      'Puerto de Las Palmas', 'Santa Catalina', 'Mesa y López',
+      'La Ballena / Feria', 'Hospital Dr. Negrín', 'Escaleritas', 'Santa Catalina (vuelta)',
+    ],
+    harshPoints: [
+      [28.1441,-15.4181],[28.1363,-15.4358],[28.1298,-15.4358],[28.1148,-15.4328],
+      [28.1028,-15.4178],[28.1188,-15.4258],[28.1320,-15.4308],[28.1228,-15.4218],
+    ],
+    modPoints: [
+      [28.1400,-15.4270],[28.1330,-15.4358],[28.1220,-15.4340],
+      [28.1088,-15.4250],[28.1058,-15.4208],[28.1108,-15.4228],
+      [28.1228,-15.4308],[28.1308,-15.4378],[28.1400,-15.4298],
+      [28.1358,-15.4238],[28.1168,-15.4298],[28.1048,-15.4188],
+      [28.1148,-15.4238],[28.1268,-15.4338],[28.1420,-15.4258],[28.1380,-15.4318],
+    ],
+    center: [28.1230, -15.4280], zoom: 13,
+    risks: [
+      { loc: [28.1441,-15.4181], desc: 'Puerto · 2 frenadas en rotonda exterior' },
+      { loc: [28.1028,-15.4178], desc: 'Hospital Negrín · 3 frenadas en cruce complejo' },
+      { loc: [28.1188,-15.4258], desc: 'Escaleritas · 3 frenadas seguidas' },
+    ],
+  },
+  {
+    id: 'L05',
+    name: 'Línea 05 · Sta. Catalina → Aeropuerto',
+    driver: 'Pedro J. González',
+    score: 41, services: 5, km: 142, harsh: 18, mod: 22,
+    color: '#C04A2A',
+    stops: [
+      [28.1363,-15.4358],[28.1412,-15.4298],[28.1358,-15.4218],
+      [28.1001,-15.4301],[27.9522,-15.3802],
+      [27.9322,-15.3908],[27.9281,-15.3851],
+    ],
+    stopNames: [
+      'Santa Catalina', 'Guanarteme', 'Alcaravaneras',
+      'San Cristóbal', 'Juan Grande',
+      'Aeropuerto T1', 'Aeropuerto T2',
+    ],
+    harshPoints: [
+      [28.1363,-15.4358],[28.1412,-15.4298],[28.1358,-15.4218],
+      [28.1001,-15.4301],[28.0500,-15.4100],[28.0100,-15.4000],
+      [27.9800,-15.3950],[27.9522,-15.3802],[27.9322,-15.3908],
+      [27.9281,-15.3851],[28.1340,-15.4278],[28.1380,-15.4248],
+      [28.1200,-15.4320],[28.0750,-15.4200],[28.0300,-15.4050],
+      [27.9650,-15.3870],[27.9400,-15.3880],[27.9300,-15.3880],
+    ],
+    modPoints: [
+      [28.1390,-15.4328],[28.1385,-15.4268],[28.1178,-15.4260],
+      [28.0800,-15.4150],[28.0600,-15.4050],[28.0200,-15.4020],
+      [27.9700,-15.3960],[27.9600,-15.3920],[27.9450,-15.3850],
+      [27.9350,-15.3870],[28.1300,-15.4310],[28.1250,-15.4340],
+      [28.1150,-15.4310],[28.0900,-15.4180],[28.0400,-15.4080],
+      [27.9900,-15.3980],[27.9750,-15.3958],[27.9550,-15.3830],
+      [27.9400,-15.3862],[27.9320,-15.3880],[28.1430,-15.4318],[28.0650,-15.4120],
+    ],
+    center: [28.0320, -15.4100], zoom: 11,
+    risks: [
+      { loc: [28.1412,-15.4298], desc: 'Guanarteme · 4 frenadas bruscas en rotonda' },
+      { loc: [28.1001,-15.4301], desc: 'San Cristóbal · 5 frenadas bruscas en intersección' },
+      { loc: [27.9522,-15.3802], desc: 'Juan Grande · 3 frenadas en acceso' },
+      { loc: [27.9322,-15.3908], desc: 'Aeropuerto T1 · 4 frenadas en terminal' },
+    ],
+  },
+]

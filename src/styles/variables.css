@@ -1,0 +1,55 @@
+:root {
+  --cream:    #F0F7FA;
+  --cream2:   #E4F0F6;
+  --warm:     #D4E8F2;
+  --sand:     #B8D4E4;
+  --aqua:     #1ab4ca;
+  --aqua2:    #1A8A9A;
+  --aqua-l:   #E0F5F8;
+  --amber:    #B8960A;
+  --amber2:   #D4AE12;
+  --amber-l:  #FBF6DC;
+  --rust:     #C04A2A;
+  --rust-l:   #FCEEE9;
+  --ocean:    #0A2A4A;
+  --ocean2:   #1A4A6A;
+  --text:     #0A1E30;
+  --text2:    #2A5070;
+  --text3:    #6A90A8;
+  --border:   rgba(30, 100, 150, 0.14);
+  --sh:       0 2px 12px rgba(10, 40, 80, 0.08);
+  --sh2:      0 6px 28px rgba(10, 40, 80, 0.14);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body, #root {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: var(--cream);
+  color: var(--text);
+  font-family: 'DM Sans', sans-serif;
+  font-size: 15px;
+}
+
+::-webkit-scrollbar       { width: 3px; }
+::-webkit-scrollbar-thumb { background: var(--sand); border-radius: 2px; }
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.2; }
+}
+
+@keyframes pgIn {
+  from { opacity: 0; transform: translateY(5px); }
+  to   { opacity: 1; transform: none; }
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}

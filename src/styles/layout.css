@@ -1,0 +1,164 @@
+.shell {
+  display: grid;
+  grid-template-rows: 56px 1fr;
+  height: 100vh;
+}
+
+/* ── TOPBAR ── */
+.topbar {
+  background: var(--ocean);
+  display: flex;
+  align-items: center;
+  padding: 0 22px;
+  gap: 12px;
+  z-index: 10;
+}
+.topbar-logo {
+  font-family: 'Fraunces', serif;
+  font-size: 18px;
+  font-weight: 700;
+  color: #F0F8FF;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+}
+.topbar-logo em { color: var(--amber2); font-style: normal; }
+.topbar-divider {
+  width: 1px;
+  height: 22px;
+  background: rgba(240, 248, 255, 0.15);
+  flex-shrink: 0;
+}
+.topbar-pill {
+  padding: 3px 11px;
+  border-radius: 100px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  white-space: nowrap;
+}
+.pill-sync {
+  background: rgba(26, 180, 202, 0.18);
+  color: var(--aqua);
+  border: 1px solid rgba(26, 180, 202, 0.35);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.pill-sync-dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--aqua);
+  animation: blink 1.8s infinite;
+  flex-shrink: 0;
+}
+.pill-label {
+  background: rgba(240, 248, 255, 0.07);
+  color: rgba(240, 248, 255, 0.5);
+  border: 1px solid rgba(240, 248, 255, 0.1);
+}
+
+/* ── NAV TABS ── */
+.nav-tabs {
+  display: flex;
+  gap: 4px;
+  margin-left: 16px;
+}
+.nav-tab {
+  padding: 5px 16px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  color: rgba(240, 248, 255, 0.5);
+  border: 1px solid transparent;
+  transition: all 0.18s;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  user-select: none;
+  white-space: nowrap;
+}
+.nav-tab:hover {
+  color: rgba(240, 248, 255, 0.8);
+  background: rgba(240, 248, 255, 0.06);
+}
+.nav-tab.active {
+  color: #F0F8FF;
+  background: rgba(26, 180, 202, 0.18);
+  border-color: rgba(26, 180, 202, 0.35);
+}
+
+.topbar-right {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.topbar-date {
+  font-size: 12px;
+  color: rgba(240, 248, 255, 0.3);
+}
+.topbar-clock {
+  font-family: 'DM Mono', monospace;
+  font-size: 13px;
+  color: rgba(240, 248, 255, 0.45);
+}
+
+/* ── PAGE WRAPPER ── */
+.page {
+  overflow-y: auto;
+  height: 100%;
+  animation: pgIn 0.22s ease;
+}
+.page-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 20px 24px 60px;
+}
+
+/* ── PAGE HEADER ── */
+.pg-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.pg-title {
+  font-family: 'Fraunces', serif;
+  font-size: 19px;
+  font-weight: 700;
+  color: var(--text);
+  letter-spacing: -0.02em;
+}
+.pg-sub {
+  font-size: 12.5px;
+  color: var(--text3);
+  margin-top: 3px;
+}
+.pg-badge {
+  padding: 5px 14px;
+  border-radius: 100px;
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.badge-aq {
+  background: var(--aqua-l);
+  color: var(--aqua2);
+  border: 1px solid rgba(26, 180, 202, 0.25);
+}
+.badge-am {
+  background: var(--amber-l);
+  color: var(--amber);
+  border: 1px solid rgba(184, 150, 10, 0.25);
+}
+
+/* ── RESPONSIVE ── */
+@media (max-width: 860px) {
+  .nav-tab .tab-text { display: none; }
+  .topbar-date { display: none; }
+  .page-inner { padding: 14px 14px 60px; }
+}

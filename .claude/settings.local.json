@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -s \"http://localhost:3001/api/drivers\")",
+      "Bash(curl -s \"http://localhost:3001/api/map-routes\")",
+      "Bash(curl -s \"http://localhost:3001/api/proposals\")",
+      "Bash(taskkill /F /IM node.exe)",
+      "Bash(taskkill //F //IM node.exe)",
+      "Bash(code --install-extension qwtel.sqlite-viewer)",
+      "Bash(where code:*)",
+      "Bash(code.cmd --install-extension qwtel.sqlite-viewer)",
+      "Bash(code.cmd \"c:/Users/daniel.padron/Documents/Mz- Desarollos/BSAS/bsas-demo/bsas-demo/server/bsas.db\")",
+      "Bash(cmd /c \"\\\\\"C:\\\\\\\\Users\\\\\\\\daniel.padron\\\\\\\\AppData\\\\\\\\Local\\\\\\\\Programs\\\\\\\\Microsoft VS Code\\\\\\\\bin\\\\\\\\code.cmd\\\\\" \\\\\"c:\\\\\\\\Users\\\\\\\\daniel.padron\\\\\\\\Documents\\\\\\\\Mz- Desarollos\\\\\\\\BSAS\\\\\\\\bsas-demo\\\\\\\\bsas-demo\\\\\\\\server\\\\\\\\bsas.db\\\\\"\")",
+      "WebSearch",
+      "WebFetch(domain:nominatim.openstreetmap.org)"
+    ]
+  }
+}
